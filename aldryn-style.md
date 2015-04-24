@@ -13,4 +13,9 @@ so the equivalent structure in "structure mode" is:
 
 `style plugin`
 
-### Usage 
+In order to achieve this, you will need to install the style plugin to your project
+
+
+###usage
+
+1. In your project switch to structure mode and add plugin "style"
