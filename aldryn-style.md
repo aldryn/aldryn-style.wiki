@@ -4,7 +4,7 @@ This plugins enable to add the class attribute to a tag.
 
 ### Introduction
 
-The basic dom structure of the bootstrap blockquote is this:
+The rudimentary dom structure of the style plugin is this:
 
 `<div class="your-class"></div>`
 
